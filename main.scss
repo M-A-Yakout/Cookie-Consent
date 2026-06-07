@@ -1,5 +1,6 @@
 // import size
 @use "./scss/variables/size" as *;
+@use "./scss/variables/colors" as *;
 
 // Helpers/Mixins
 
@@ -38,6 +39,7 @@ body {
 
   & button {
     @include button;
+    color: $colorBlue;
   }
 }
 
