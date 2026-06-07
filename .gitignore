@@ -1,0 +1,5 @@
+# hide unused server
+.vscode/
+
+# hide config for app
+prepros.config

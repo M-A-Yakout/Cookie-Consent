@@ -1,0 +1,5 @@
+@mixin overlay {
+  position: fixed;
+  inset: 0;
+  backdrop-filter: brightness(50%);
+}

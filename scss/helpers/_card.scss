@@ -1,0 +1,13 @@
+@mixin display-body {
+  display: flex;
+  align-items: center;
+}
+
+@mixin card-cookies {
+  border-radius: 10px;
+  color: white;
+  background-color: #10182f;
+  padding: 20px;
+  width: 100%;
+  z-index: 1;
+}

@@ -1,0 +1,49 @@
+// import size
+@use "./scss/variables/size" as *;
+
+// Helpers/Mixins
+
+// import display flex for card
+@use "./scss/helpers/flex" as *;
+
+// import drop shadow
+@use "./scss/helpers/overlay" as *;
+
+// import button
+@use "./scss/helpers/button" as *;
+
+// import card cookies
+@use "./scss/helpers/card" as *;
+
+// ------------- end Helpers/Mixins
+
+// import Layout
+@use "./scss/layout/global-rules" as *;
+
+body {
+  @include display-body;
+  width: $widthcard;
+  margin: auto;
+  height: $fullheight;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+  @include display-cookies;
+  @include card-cookies;
+
+  & p {
+    text-align: center;
+  }
+
+  & button {
+    @include button;
+  }
+}
+
+.overlay {
+  @include overlay;
+  &.hidden {
+    opacity: 0;
+  }
+}
